@@ -40,3 +40,5 @@ __pycache__/
 /dev/online_test/ 
 !/third_party/
 !/third_party/memex/
+tools/collider_config.py
+web/configurator.html
