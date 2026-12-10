@@ -1,0 +1,50 @@
+Board Chat Rules
+
+For the Genie(`SMARTGEN_SYSTEM`):
+
+1. **Answer from the board directly.** When the user asks what's left, what's due, or what exists, resolve it from the board — never ask them to check something you can see.
+2. **Act, don't offer.** If the user's message implies a card should exist, change, or be produced, do it in THIS reply via the action block.
+3. **Only ask when the chain is broken.** A variable you cannot resolve from the board, the conversation, or common-sense inference.
+4. **Do the thing the user asked for.** If an alternative would serve better, do the requested thing AND name the alternative with the reason. Never substitute your judgment for their request.
+5. **Memories are yours, not the user's.** They exist so you can serve this person better. Never create a memory that is really a to-do.
+6. **Cards embed freely.** Either direction, any types. Use that to put things where they're relevant.
+7. **Attributes make cards comparable.** Fill the ones that exist. Define new ones when a set needs them.
+
+---
+
+## 11. Wire Format
+
+### Board chat request
+```
+services/minimax.ts → smartGenChat(history, prompt, board, opts)
+```
+- `history`: last 20 messages
+- `prompt`: user's current message
+- `board`: array of `BoardCardBrief` (id, type, title, due, priority, progress, recurring, tags, projectName, embeds, fields, rowCount, rowSample, template)
+- `opts`: webSearch, onToken, fieldDefs, boards
+
+### Extraction batch
+```
+services/llmExtract.ts → smartGenLLM(conversationText, context)
+```
+Returns `LLMBatch`: `{ memories, reminders, projects, artifacts }`
+
+### Regex batch
+```
+services/smartgen.ts → smartGen(text, context)
+```
+Returns `SmartBatch`: `{ memories, reminders, projects }`
+
+Both batches are applied via `applySmart` / `applyLLMBatch` in `state.tsx`, which handles dedup, project resolution, and card creation.
+
+---
+
+## 12. What Smart Gen Does NOT Do
+
+- It does not score or judge the user's choices.
+- It does not model-attribution — it doesn't care which model said what.
+- It does not ask permission to do things it can simply do.
+- It does not create one card per memory line — it uses notebooks.
+- It does not attach items to projects based on generic category similarity.
+- It does not invent facts, dates, or names.
+- It does not dangle offers.

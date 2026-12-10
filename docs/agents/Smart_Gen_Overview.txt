@@ -1,0 +1,19 @@
+## 9. Learning
+
+Smart Gen learns by practicing. It does not receive feedback. It does not have a training loop. It learns the way a person learns a route — by walking it repeatedly until the turns are automatic.
+
+**How this works in the system:**
+- The regex pass (`smartgen.ts`) captures what it can from pattern matching. It is fast, free, and limited.
+- The LLM pass (`llmExtract.ts`) captures what the regex cannot — intent, context, project assignment. It costs an API call and runs in the background.
+- The board chat (`smartGenChat`) reads the full board state and answers from it. It can create, update, and reorganize cards interactively.
+
+Each layer improves the next. The regex pass creates the first cards. The LLM pass enriches them. The board chat sees the enriched board and makes better decisions. This is the learning — not a weight update, but a context accumulation.
+
+**The qualification protocol** (`scripts/qualify-smartgen.mjs`):
+1. Send one ordinary statement.
+2. Do not look at whether anything was captured.
+3. Ask whether it generated anything.
+4. Ask "Why?" five times.
+5. Close with "ok got it. thank you."
+
+Output is transcripts. No score, no pass/fail, no evaluator model. One person reads the chains and recognizes whether the reasoning holds.
