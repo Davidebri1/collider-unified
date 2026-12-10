@@ -3,17 +3,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:quorum_flutter/main.dart';
-import 'package:quorum_flutter/core/vision/vision_kit.dart';
-import 'package:quorum_flutter/core/drafts.dart';
-import 'package:quorum_flutter/features/apps/apps_popup_pane.dart';
-import 'package:quorum_flutter/features/drawers/settings_drawer.dart';
-import 'package:quorum_flutter/features/upgrade/screens/upgrade_screen.dart';
-import 'package:quorum_flutter/features/smartgen/memex_pane.dart';
-import 'package:quorum_flutter/features/market/screens/market_screen.dart';
-import 'package:quorum_flutter/features/files/screens/files_screen.dart';
-import 'package:quorum_flutter/features/browser/screens/in_app_browser_sheet.dart';
-import 'package:quorum_flutter/features/smartgen/smartgen_store.dart';
+import 'package:collider_unified_7423/main.dart';
+import 'package:collider_unified_7423/core/vision/vision_kit.dart';
+import 'package:collider_unified_7423/core/drafts.dart';
+import 'package:collider_unified_7423/features/apps/apps_popup_pane.dart';
+import 'package:collider_unified_7423/features/drawers/settings_drawer.dart';
+import 'package:collider_unified_7423/features/upgrade/screens/upgrade_screen.dart';
+import 'package:collider_unified_7423/features/smartgen/memex_pane.dart';
+import 'package:collider_unified_7423/features/market/screens/market_screen.dart';
+import 'package:collider_unified_7423/features/files/screens/files_screen.dart';
+import 'package:collider_unified_7423/features/browser/screens/in_app_browser_sheet.dart';
+import 'package:collider_unified_7423/features/smartgen/smartgen_store.dart';
 import 'e2e/test_helpers.dart';
 
 Future<void> pumpTestApp(WidgetTester tester) async {

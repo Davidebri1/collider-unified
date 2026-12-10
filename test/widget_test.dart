@@ -2,16 +2,16 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
-import 'package:quorum_flutter/features/apps/apps_popup_pane.dart';
-import 'package:quorum_flutter/features/drawers/history_pane.dart';
-import 'package:quorum_flutter/features/drawers/settings_drawer.dart';
-import 'package:quorum_flutter/features/nav/permanent_nav_bar.dart';
-import 'package:quorum_flutter/features/nav/side_nav_rail.dart';
-import 'package:quorum_flutter/features/prompt/floating_prompt.dart';
-import 'package:quorum_flutter/features/smartgen/memex_pane.dart';
-import 'package:quorum_flutter/features/theme/premium_theme_market_view.dart';
-import 'package:quorum_flutter/features/wallpaper/widgets/windowless_theme_scroller.dart';
-import 'package:quorum_flutter/main.dart';
+import 'package:collider_unified_7423/features/apps/apps_popup_pane.dart';
+import 'package:collider_unified_7423/features/drawers/history_pane.dart';
+import 'package:collider_unified_7423/features/drawers/settings_drawer.dart';
+import 'package:collider_unified_7423/features/nav/permanent_nav_bar.dart';
+import 'package:collider_unified_7423/features/nav/side_nav_rail.dart';
+import 'package:collider_unified_7423/features/prompt/floating_prompt.dart';
+import 'package:collider_unified_7423/features/smartgen/memex_pane.dart';
+import 'package:collider_unified_7423/features/theme/premium_theme_market_view.dart';
+import 'package:collider_unified_7423/features/wallpaper/widgets/windowless_theme_scroller.dart';
+import 'package:collider_unified_7423/main.dart';
 
 import 'e2e/test_helpers.dart';
 

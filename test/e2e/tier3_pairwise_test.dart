@@ -1,12 +1,12 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:quorum_flutter/main.dart';
-import 'package:quorum_flutter/core/audio/music_player.dart';
-import 'package:quorum_flutter/core/drafts.dart';
-import 'package:quorum_flutter/models/theme_def.dart';
-import 'package:quorum_flutter/features/smartgen/smartgen_store.dart';
-import 'package:quorum_flutter/features/smartgen/memex_pane.dart';
-import 'package:quorum_flutter/features/drawers/settings_drawer.dart';
-import 'package:quorum_flutter/features/apps/apps_popup_pane.dart';
+import 'package:collider_unified_7423/main.dart';
+import 'package:collider_unified_7423/core/audio/music_player.dart';
+import 'package:collider_unified_7423/core/drafts.dart';
+import 'package:collider_unified_7423/models/theme_def.dart';
+import 'package:collider_unified_7423/features/smartgen/smartgen_store.dart';
+import 'package:collider_unified_7423/features/smartgen/memex_pane.dart';
+import 'package:collider_unified_7423/features/drawers/settings_drawer.dart';
+import 'package:collider_unified_7423/features/apps/apps_popup_pane.dart';
 
 import 'test_helpers.dart';
 

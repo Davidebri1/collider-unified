@@ -6,16 +6,16 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:quorum_flutter/main.dart';
-import 'package:quorum_flutter/core/vision/vision_kit.dart';
-import 'package:quorum_flutter/core/theme/specular_border.dart';
-import 'package:quorum_flutter/features/apps/apps_popup_pane.dart';
-import 'package:quorum_flutter/features/smartgen/memex_pane.dart';
-import 'package:quorum_flutter/features/market/screens/market_screen.dart';
-import 'package:quorum_flutter/features/files/screens/files_screen.dart';
-import 'package:quorum_flutter/features/documents/documents_screen.dart';
-import 'package:quorum_flutter/features/nav/permanent_nav_bar.dart';
-import 'package:quorum_flutter/core/vision/work_surface.dart';
+import 'package:collider_unified_7423/main.dart';
+import 'package:collider_unified_7423/core/vision/vision_kit.dart';
+import 'package:collider_unified_7423/core/theme/specular_border.dart';
+import 'package:collider_unified_7423/features/apps/apps_popup_pane.dart';
+import 'package:collider_unified_7423/features/smartgen/memex_pane.dart';
+import 'package:collider_unified_7423/features/market/screens/market_screen.dart';
+import 'package:collider_unified_7423/features/files/screens/files_screen.dart';
+import 'package:collider_unified_7423/features/documents/documents_screen.dart';
+import 'package:collider_unified_7423/features/nav/permanent_nav_bar.dart';
+import 'package:collider_unified_7423/core/vision/work_surface.dart';
 
 import 'e2e/test_helpers.dart';
 

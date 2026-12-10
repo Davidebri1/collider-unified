@@ -12,12 +12,12 @@ import 'package:multi_split_view/multi_split_view.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:material_ui/material_ui.dart' as modern;
 
-import 'package:quorum_flutter/main.dart';
-import 'package:quorum_flutter/core/animation/spatial_motion.dart';
-import 'package:quorum_flutter/core/theme/spatial_theme.dart';
-import 'package:quorum_flutter/features/smartgen/smartgen_store.dart';
-import 'package:quorum_flutter/features/smartgen/memex_pane.dart';
-import 'package:quorum_flutter/features/browser/screens/in_app_browser_sheet.dart';
+import 'package:collider_unified_7423/main.dart';
+import 'package:collider_unified_7423/core/animation/spatial_motion.dart';
+import 'package:collider_unified_7423/core/theme/spatial_theme.dart';
+import 'package:collider_unified_7423/features/smartgen/smartgen_store.dart';
+import 'package:collider_unified_7423/features/smartgen/memex_pane.dart';
+import 'package:collider_unified_7423/features/browser/screens/in_app_browser_sheet.dart';
 import 'e2e/test_helpers.dart';
 
 void main() {

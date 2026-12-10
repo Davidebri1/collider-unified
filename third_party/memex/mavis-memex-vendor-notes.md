@@ -55,3 +55,6 @@ publication.
    available on the web, so that call throws at runtime and the profile
    setup can never complete in a web build. The lookup is skipped on the
    web. Device builds are unaffected.
+6. **Foundation import added to the web shim.** The web shim above uses
+   kIsWeb, which the material library does not export. foundation is
+   imported explicitly for it.
