@@ -6,12 +6,12 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:quorum_flutter/main.dart';
-import 'package:quorum_flutter/core/audio/music_player.dart';
-import 'package:quorum_flutter/features/drawers/settings_drawer.dart';
-import 'package:quorum_flutter/features/apps/apps_popup_pane.dart';
-import 'package:quorum_flutter/features/nav/permanent_nav_bar.dart';
-import 'package:quorum_flutter/features/prompt/floating_prompt.dart';
+import 'package:collider_unified_7423/main.dart';
+import 'package:collider_unified_7423/core/audio/music_player.dart';
+import 'package:collider_unified_7423/features/drawers/settings_drawer.dart';
+import 'package:collider_unified_7423/features/apps/apps_popup_pane.dart';
+import 'package:collider_unified_7423/features/nav/permanent_nav_bar.dart';
+import 'package:collider_unified_7423/features/prompt/floating_prompt.dart';
 
 /// 1x1 transparent PNG data for mock image responses
 final Uint8List kTransparentPng = Uint8List.fromList(<int>[

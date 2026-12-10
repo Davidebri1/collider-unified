@@ -11,10 +11,10 @@
 
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:quorum_flutter/main.dart';
-import 'package:quorum_flutter/core/audio/music_player.dart';
-import 'package:quorum_flutter/features/drawers/settings_drawer.dart';
-import 'package:quorum_flutter/features/nav/permanent_nav_bar.dart';
+import 'package:collider_unified_7423/main.dart';
+import 'package:collider_unified_7423/core/audio/music_player.dart';
+import 'package:collider_unified_7423/features/drawers/settings_drawer.dart';
+import 'package:collider_unified_7423/features/nav/permanent_nav_bar.dart';
 
 import 'e2e/test_helpers.dart';
 

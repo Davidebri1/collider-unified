@@ -16,12 +16,12 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'package:quorum_flutter/core/audio/music_player.dart';
-import 'package:quorum_flutter/core/media/live_frames.dart';
-import 'package:quorum_flutter/models/theme_def.dart';
-import 'package:quorum_flutter/features/media/generations_pane.dart';
-import 'package:quorum_flutter/features/media/picture_viewer.dart';
-import 'package:quorum_flutter/features/music/music_widget.dart';
+import 'package:collider_unified_7423/core/audio/music_player.dart';
+import 'package:collider_unified_7423/core/media/live_frames.dart';
+import 'package:collider_unified_7423/models/theme_def.dart';
+import 'package:collider_unified_7423/features/media/generations_pane.dart';
+import 'package:collider_unified_7423/features/media/picture_viewer.dart';
+import 'package:collider_unified_7423/features/music/music_widget.dart';
 
 import 'e2e/test_helpers.dart';
 

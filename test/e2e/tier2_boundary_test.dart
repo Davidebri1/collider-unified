@@ -1,11 +1,11 @@
 import 'dart:math' as math;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:quorum_flutter/core/vision/vision_kit.dart';
-import 'package:quorum_flutter/core/audio/music_player.dart';
-import 'package:quorum_flutter/models/model_def.dart';
-import 'package:quorum_flutter/models/theme_def.dart';
-import 'package:quorum_flutter/features/ticker/widgets/consensus_row.dart';
+import 'package:collider_unified_7423/core/vision/vision_kit.dart';
+import 'package:collider_unified_7423/core/audio/music_player.dart';
+import 'package:collider_unified_7423/models/model_def.dart';
+import 'package:collider_unified_7423/models/theme_def.dart';
+import 'package:collider_unified_7423/features/ticker/widgets/consensus_row.dart';
 
 import 'test_helpers.dart';
 

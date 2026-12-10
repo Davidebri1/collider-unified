@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:quorum_flutter/features/smartgen/smartgen_store.dart';
-import 'package:quorum_flutter/features/smartgen/widgets/smartgen_tokens.dart';
-import 'package:quorum_flutter/features/smartgen/controllers/appflowy_smartgen_bridge.dart';
-import 'package:quorum_flutter/features/smartgen/widgets/counterpart_boards.dart';
+import 'package:collider_unified_7423/features/smartgen/smartgen_store.dart';
+import 'package:collider_unified_7423/features/smartgen/widgets/smartgen_tokens.dart';
+import 'package:collider_unified_7423/features/smartgen/controllers/appflowy_smartgen_bridge.dart';
+import 'package:collider_unified_7423/features/smartgen/widgets/counterpart_boards.dart';
 
 import 'package:shared_preferences/shared_preferences.dart';
 

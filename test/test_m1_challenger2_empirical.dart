@@ -3,11 +3,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vector_math/vector_math_64.dart' hide Colors;
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:quorum_flutter/models/ticker_item.dart';
-import 'package:quorum_flutter/models/model_def.dart';
-import 'package:quorum_flutter/features/ticker/widgets/consensus_row.dart';
-import 'package:quorum_flutter/features/ticker/widgets/model_pill.dart';
-import 'package:quorum_flutter/core/vision/vision_kit.dart';
+import 'package:collider_unified_7423/models/ticker_item.dart';
+import 'package:collider_unified_7423/models/model_def.dart';
+import 'package:collider_unified_7423/features/ticker/widgets/consensus_row.dart';
+import 'package:collider_unified_7423/features/ticker/widgets/model_pill.dart';
+import 'package:collider_unified_7423/core/vision/vision_kit.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
