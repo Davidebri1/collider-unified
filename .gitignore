@@ -37,8 +37,17 @@ __pycache__/
 # about 75 MB a time; the exe itself goes up as a release download instead.
 /dev/exe/
 /dev/space_stage/ 
-/dev/online_test/ 
+/dev/online_test/ 
+
 !/third_party/
 !/third_party/memex/
 tools/collider_config.py
 web/configurator.html
+# closeout 2026-12-19: the remaining credential-bearing local files stay on disk, never in git
+dev/online_test/data/collider_config.json
+dev/online_test/data_agents/collider_config.json
+dev/online_test/data_cfg/collider_config.json
+dev/online_test/data_real/collider_config.json
+tools/cloudflare_worker.js
+dev/space/store.json
+dev/phone_link.txt
